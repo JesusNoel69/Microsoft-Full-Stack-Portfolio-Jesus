@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio for Microsoft Full-Stack Course</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="brand">
+        <img
+          src="assets/avatar.png"
+          alt="Portrait of Jesus Noel Zamora Gomez"
+          width="64"
+          height="64"
+        />
+        <h1>Jesus Noel Zamora Gomez</h1>
+        <p class="tagline">
+          Full-stack Developer • Angular • .NET • Data Dashboards
+        </p>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about" aria-current="page">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <a
+              href="https://github.com/JesusNoel69"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit my GitHub profile"
+              >GitHub</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ===== About ===== -->
+      <section id="about" class="section about" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <p>
+          I’m a developer focused on building pragmatic, performant apps across
+          web and desktop. I work with <strong>Angular 17 + Material</strong>,
+          <strong>.NET</strong> (C# / EF Core),
+          <strong>MySQL/SQL Server</strong>, and modern JS stacks. I enjoy clean
+          architecture (hexagonal, DDD), data visualization, and UX details.
+        </p>
+        <ul class="highlights">
+          <li>
+            Scrum-based project management tool aligned to ISO/IEC 29110-4.
+          </li>
+          <li>
+            Manufacturing analytics dashboards (OEE, FTQ, downtime) for
+            shop-floor lines.
+          </li>
+          <li>
+            Side projects: custom programming language experiments, helpdesk
+            system, and more.
+          </li>
+        </ul>
+        <figure class="hero-figure">
+          <img
+            src="assets/hero-placeholder.jpg"
+            alt="Collage of code editor, dashboard charts and app UI screens"
+            width="1200"
+            height="600"
+          />
+          <figcaption>
+            Selected work: dashboards, web apps, and UI prototypes.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- ===== Projects ===== -->
+      <section
+        id="projects"
+        class="section projects"
+        aria-labelledby="projects-title"
+      >
+        <h2 id="projects-title">Projects</h2>
+
+        <div class="project-grid" role="list">
+          <!-- Helpdesk -->
+          <article class="project-card" role="listitem">
+            <header>
+              <h3>
+                <a
+                  href="https://github.com/JesusNoel69/Helpdesk"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Helpdesk (Hexagonal • Node.js + React + MySQL)
+                </a>
+              </h3>
+            </header>
+            <p>
+              Ticketing system with entities like
+              <em>Ticket, Priority, StateType</em> and role-based access.
+              Implements ports & adapters and clean domain modeling.
+            </p>
+            <ul class="meta">
+              <li>Stack: Node.js, React, MySQL</li>
+              <li>Architecture: Hexagonal</li>
+            </ul>
+          </article>
+
+          <!-- LadonLang -->
+          <article class="project-card" role="listitem">
+            <header>
+              <h3>
+                <a
+                  href="https://github.com/JesusNoel69/LadonLang"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  LadonLang (Language Experiment)
+                </a>
+              </h3>
+            </header>
+            <p>
+              A multi-paradigm language experiment inspired by C# data
+              annotations, exploring syntax portability and reduced reliance on
+              classic design patterns.
+            </p>
+            <ul class="meta">
+              <li>Focus: Parsing, semantics</li>
+              <li>Topic: Language design</li>
+            </ul>
+          </article>
+
+          <!-- Scrum Project Manager -->
+          <article class="project-card" role="listitem">
+            <header>
+              <h3>
+                <a
+                  href="https://github.com/JesusNoel69"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Scrum Project Manager (Angular + .NET + MySQL)
+                </a>
+              </h3>
+            </header>
+            <p>
+              A web app to manage Scrum projects aligned with ISO/IEC 29110-4:
+              product backlog, sprints, change tracking, and team profiles.
+            </p>
+            <ul class="meta">
+              <li>Stack: Angular 17, .NET, MySQL</li>
+              <li>Features: Boards, Sprints, ChangeDetails</li>
+            </ul>
+          </article>
+
+          <!-- Neural Network -->
+          <article class="project-card" role="listitem">
+            <header>
+              <h3>
+                <a
+                  href="https://github.com/JesusNoel69/Neural-Network"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Neural-Network (Experiments)
+                </a>
+              </h3>
+            </header>
+            <p>
+              Personal ML experiments and utilities for understanding layers,
+              activation, and training loops; to be used in small demos.
+            </p>
+            <ul class="meta">
+              <li>Topic: ML experiments</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="more-projects">
+          See more on my GitHub:
+          <a
+            href="https://github.com/JesusNoel69"
+            target="_blank"
+            rel="noopener noreferrer"
+            >github.com/JesusNoel69</a
+          >
+        </p>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section
+        id="contact"
+        class="section contact"
+        aria-labelledby="contact-title"
+      >
+        <h2 id="contact-title">Contact</h2>
+        <p>You can reach me via GitHub or this form:</p>
+
+        <form
+          class="contact-form"
+          action="#"
+          method="post"
+          aria-describedby="contact-help"
+        >
+          <div id="contact-help" class="sr-only">All fields are required.</div>
+
+          <label for="name">Name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            required
+          />
+
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+          />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button id="send-message" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <small
+        >© <span id="year"></span> Jesus Noel Zamora Gomez — All rights
+        reserved.</small
+      >
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
